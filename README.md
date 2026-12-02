@@ -115,31 +115,19 @@ This new time demands from us an always be learning mindset.
 ## Find Me Online
 
 <div align="center">
-
-<a href="https://www.linkedin.com/in/gustavosanchezgalarza/">
-  <img src="https://img.shields.io/badge/LinkedIn-gustavosanchezgalarza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://github.com/gusanchefullstack">
-  <img src="https://img.shields.io/badge/GitHub-gusanchefullstack-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://hashnode.com/@gusanchedev">
-  <img src="https://img.shields.io/badge/Hashnode-@gusanchedev-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<a href="https://x.com/gusanchedev">
-  <img src="https://img.shields.io/badge/X-@gusanchedev-000000?style=for-the-badge&logo=x&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://bsky.app/profile/gusanchedev.bsky.social">
-  <img src="https://img.shields.io/badge/Bluesky-gusanchedev.bsky.social-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://www.freecodecamp.org/gusanchedev">
-  <img src="https://img.shields.io/badge/freeCodeCamp-gusanchedev-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white" />
-</a>
-
+  <a href="https://www.linkedin.com/in/gustavosanchezgalarza/" title="LinkedIn"><img src="./assets/social/linkedin.svg" width="44" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://github.com/gusanchefullstack" title="GitHub"><img src="./assets/social/github.svg" width="44" alt="GitHub" /></a>
+  &nbsp;
+  <a href="https://hashnode.com/@gusanchedev" title="Hashnode"><img src="./assets/social/hashnode.svg" width="44" alt="Hashnode" /></a>
+  &nbsp;
+  <a href="https://x.com/gusanchedev" title="X"><img src="./assets/social/x.svg" width="44" alt="X" /></a>
+  &nbsp;
+  <a href="https://bsky.app/profile/gusanchedev.bsky.social" title="Bluesky"><img src="./assets/social/bluesky.svg" width="44" alt="Bluesky" /></a>
+  &nbsp;
+  <a href="https://www.freecodecamp.org/gusanchedev" title="freeCodeCamp"><img src="./assets/social/freecodecamp.svg" width="44" alt="freeCodeCamp" /></a>
 </div>
+
+<br/>
+
+<img width="100%" alt="Let's connect" src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:c084fc&height=140&section=footer&text=Let's%20connect&fontSize=32&fontColor=ffffff&fontAlignY=65" />
