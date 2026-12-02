@@ -115,11 +115,17 @@ This new time demands from us an always be learning mindset.
 ## Find Me Online
 
 <div align="center">
+  <img alt="Let's build something together. Open to full-time roles, hybrid or remote." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=520&lines=Let's+build+something+together+%F0%9F%9A%80;Open+to+full-time+roles%2C+hybrid+or+remote;Say+hi+on+any+of+these+%F0%9F%91%87" />
+</div>
+
+<br/>
+
+<div align="center">
   <a href="https://www.linkedin.com/in/gustavosanchezgalarza/" title="LinkedIn"><img src="./assets/social/linkedin.svg" width="44" alt="LinkedIn" /></a>
   &nbsp;
   <a href="https://github.com/gusanchefullstack" title="GitHub"><img src="./assets/social/github.svg" width="44" alt="GitHub" /></a>
   &nbsp;
-  <a href="https://hashnode.com/@gusanchedev" title="Hashnode"><img src="./assets/social/hashnode.svg" width="44" alt="Hashnode" /></a>
+  <a href="https://dev.to/gusanchedev" title="DEV Community"><img src="./assets/social/devto.svg" width="44" alt="DEV Community" /></a>
   &nbsp;
   <a href="https://x.com/gusanchedev" title="X"><img src="./assets/social/x.svg" width="44" alt="X" /></a>
   &nbsp;
@@ -127,7 +133,3 @@ This new time demands from us an always be learning mindset.
   &nbsp;
   <a href="https://www.freecodecamp.org/gusanchedev" title="freeCodeCamp"><img src="./assets/social/freecodecamp.svg" width="44" alt="freeCodeCamp" /></a>
 </div>
-
-<br/>
-
-<img width="100%" alt="Let's connect" src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:c084fc&height=140&section=footer&text=Let's%20connect&fontSize=32&fontColor=ffffff&fontAlignY=65" />
