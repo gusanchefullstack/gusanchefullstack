@@ -100,6 +100,18 @@ This new time demands from us an always be learning mindset.
 
 <br/>
 
+## My Contributions
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./snake/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./snake/github-snake.svg" />
+    <img alt="Snake animation eating my GitHub contribution grid" src="./snake/github-snake.svg" />
+  </picture>
+</div>
+
+<br/>
+
 ## Find Me Online
 
 <div align="center">
