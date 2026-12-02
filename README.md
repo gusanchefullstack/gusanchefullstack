@@ -89,24 +89,13 @@ This new time demands from us an always be learning mindset.
 ## GitHub Stats
 
 <div align="center">
-  <a href="https://github-stats-extended.vercel.app/api?username=gusanchefullstack">
   <picture>
     <source
-      srcset="https://github-stats-extended.vercel.app/api?username=gusanchefullstack&theme=dark_github"
+      srcset="./profile-3d-contrib/profile-night-rainbow.svg"
       media="(prefers-color-scheme: dark)"
     />
-    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api?username=gusanchefullstack&theme=shades-of-purple" />
+    <img alt="3D contribution calendar with GitHub stats" src="./profile-3d-contrib/profile-green-animate.svg" />
   </picture>
-</a>
-<a href="https://github-stats-extended.vercel.app/api/top-langs?username=gusanchefullstack&layout=compact&langs_count=8&card_width=320">
-  <picture>
-    <source
-      srcset="https://github-stats-extended.vercel.app/api/top-langs?username=gusanchefullstack&layout=compact&langs_count=8&card_width=320&theme=shades-of-purple"
-      media="(prefers-color-scheme: dark)"
-    />
-    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=gusanchefullstack&layout=compact&langs_count=8&card_width=320&theme=shades-of-purple" />
-  </picture>
-</a>
 </div>
 
 <br/>
