@@ -1,49 +1,52 @@
-<h1 align="center">Gustavo Sanchez</h1>
-<h3 align="center">Building at the Intersection of Software Engineering, AI and Sales</h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/hero-dark.svg" /><img alt="Gustavo Sanchez — Full-stack AI engineer. I turn product ambiguity into shipped AI systems. 20+ Software projects shipped in 2026. · 10+ yrs Professional experience." src="./assets/readme/hero-light.svg" width="100%" /></picture>
 
-<div align="center">
-  <p>Software Engineer focused in fullstack (Frontend & Backend) applications &amp; always in <strong>learning mode</strong></p>
-  <p>📍 San Francisco, CA &nbsp;&nbsp;|&nbsp;&nbsp; 💼 Open to full-time roles hybrid or remote</p>
-  <a href="https://gustavosanchez.dev">🌐 gustavosanchez.dev</a>
-</div>
+<p align="center">
+  <a href="https://www.gustavosanchez.dev"><strong>gustavosanchez.dev</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.gustavosanchez.dev/Gustavo-Sanchez-Resume.pdf">Résumé (PDF)</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/gustavosanchezgalarza/">LinkedIn</a>
+</p>
 
-<br/>
+## Selected proof
 
-## About Me
+Five products. Five kinds of engineering judgment.
 
-I’m an engineer (in electronic and telecommunications) from Colombia 🇨🇴. Recently I moved to the US and I’m dedicated to continue my pathway as software engineer.
-I love to build modern web experiences using clean code, thoughtful architectures and great user interfaces. Because today the operational part of coding is already AI assisted or even replaced, the key contributions of an engineer are judgment and business acumen to understand why and when to build, execution planning to orchestrate AI agents and to make decisions about architecture and integrations based in solid technical background and systems design.
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-01-dark.svg" /><img alt="EnglishChunks.guru — AI speaking coach in production" src="./assets/readme/card-01-light.svg" width="49%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-02-dark.svg" /><img alt="Nelson — Full-stack personal budgeting" src="./assets/readme/card-02-light.svg" width="49%" /></picture>
+</p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-03-dark.svg" /><img alt="FX Checker — Tested currency intelligence" src="./assets/readme/card-03-light.svg" width="49%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-04-dark.svg" /><img alt="Voice Profile Onboarding — Voice AI onboarding experiment" src="./assets/readme/card-04-light.svg" width="49%" /></picture>
+</p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-05-dark.svg" /><img alt="IdiomsMasterGirl — Local-first AI idiom coach" src="./assets/readme/card-05-light.svg" width="49%" /></picture>
+</p>
 
-In this new journey of my career I want to craft software solutions leveraging my previous knowledge of systems engineering and software B2B sales to combine them with new learnings about Artificial Intelligence for designing, developing and deployment of powerful AI apps.
+| | Links |
+|:--|:--|
+| **01 EnglishChunks.guru** | [Visit product ↗](https://englishchunks.guru) · [Source](https://github.com/gusanchefullstack/englishchunks.guru) |
+| **02 Nelson** | [Visit product ↗](https://fsdev-nelson-frontend.vercel.app) · [Source](https://github.com/gusanchefullstack/fsdev-nelson-frontend) |
+| **03 FX Checker** | [Visit product ↗](https://fsdev-foreign-exchange-checker.vercel.app) · [Source](https://github.com/gusanchefullstack/fsdev-foreign-exchange-checker) |
+| **04 Voice Profile Onboarding** | [Source](https://github.com/gusanchefullstack/voice-profile-onboarding) · [Write-up on DEV](https://dev.to/gusanchedev/voice-profile-onboarding-replace-a-signup-form-with-a-two-minute-voice-chat-and-cut-its-cost-by-30h1) |
+| **05 IdiomsMasterGirl** | [Source](https://github.com/gusanchefullstack/idioms-master-girl) · [Write-up on DEV](https://dev.to/gusanchedev/i-built-my-wife-a-patient-english-idiom-coach-that-runs-on-our-laptop-2m0h) |
 
-This new time demands from us an always be learning mindset.
-<br/>
+## Stack
 
-## Tools & Technologies
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/stack-dark.svg" /><img alt="Stack: TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Node.js, Express, Python, FastAPI, Claude Code, Cursor, Claude API, ElevenLabs, Ollama, PostgreSQL, Prisma, Drizzle, Neon, MongoDB, Vitest, Testing Library, Playwright, Git, GitHub, Vercel, Postman, Figma, VS Code" src="./assets/readme/stack-light.svg" width="100%" /></picture>
 
-**Frontend**
+## Activity
 
-<img alt="JavaScript, TypeScript, React, Vite, Tailwind CSS" src="https://skillicons.dev/icons?i=js,ts,react,vite,tailwind" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-inkmist-dark.svg" /><img alt="3D contribution calendar with GitHub stats" src="./profile-3d-contrib/profile-inkmist-light.svg" width="100%" /></picture>
 
-**Backend**
+## Writing
 
-<img alt="Python, Node.js, Express, Next.js" src="https://skillicons.dev/icons?i=py,nodejs,express,nextjs" />
+- [Voice Profile Onboarding — replace a signup form with a two-minute voice chat, and cut its cost by 70%](https://dev.to/gusanchedev/voice-profile-onboarding-replace-a-signup-form-with-a-two-minute-voice-chat-and-cut-its-cost-by-30h1)
+- [EnglishChunks.guru — speak real English, one chunk a day, scored by open-source AI](https://dev.to/gusanchedev/englishchunksguru-speak-real-english-one-chunk-a-day-scored-by-open-source-ai-5f93)
+- [I Built My Wife a Patient English Idiom Coach That Runs on Our Laptop](https://dev.to/gusanchedev/i-built-my-wife-a-patient-english-idiom-coach-that-runs-on-our-laptop-2m0h)
+- [My learning path to software engineer](https://dev.to/gusanchedev/my-learning-path-to-software-engineer-2lb)
 
-**AI**
-
-<img alt="Claude Code" title="Claude Code" src="./assets/tech/claude-code.svg" width="48" />&nbsp;<img alt="Cursor" title="Cursor" src="./assets/tech/cursor.svg" width="48" />
-
-**Database**
-
-<img alt="PostgreSQL, MongoDB, Prisma" src="https://skillicons.dev/icons?i=postgres,mongodb,prisma" />
-
-**Dev Tools**
-
-<img alt="VS Code, Git, GitHub, Vercel, Postman" src="https://skillicons.dev/icons?i=vscode,git,github,vercel,postman" />
-
-<br/>
-
-## Featured Projects
+<details>
+<summary><strong>All 22 projects</strong>: case studies, apps and UI builds</summary>
 
 | Project | Description | Stack | Links |
 |---|---|---|---|
@@ -70,52 +73,13 @@ This new time demands from us an always be learning mindset.
 | **Social Links Profile** | Accessible, mobile-first social links profile card | TypeScript · CSS · Vite | [Live](https://fsdev-social-links-profile.vercel.app) · [Source](https://github.com/gusanchefullstack/fsdev-social-links-profile) |
 | **NFT Preview Card** | NFT preview card with a hover overlay effect using Tailwind's group utility | React · TypeScript · Tailwind CSS · Vite | [Live](https://fsdev-nft-preview-card-component.vercel.app/) · [Source](https://github.com/gusanchefullstack/fsdev-NFT-preview-card-component) |
 
-<br/>
+</details>
 
-## GitHub Stats
+## Connect
 
-<div align="center">
-  <picture>
-    <source
-      srcset="./profile-3d-contrib/profile-night-rainbow.svg"
-      media="(prefers-color-scheme: dark)"
-    />
-    <img alt="3D contribution calendar with GitHub stats" src="./profile-3d-contrib/profile-green-animate.svg" />
-  </picture>
-</div>
-
-<br/>
-
-## My Contributions
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./snake/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./snake/github-snake.svg" />
-    <img alt="Snake animation eating my GitHub contribution grid" src="./snake/github-snake.svg" />
-  </picture>
-</div>
-
-<br/>
-
-## Find Me Online
-
-<div align="center">
-  <img alt="Let's build something together. Open to full-time roles, hybrid or remote." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=520&lines=Let's+build+something+together+%F0%9F%9A%80;Open+to+full-time+roles%2C+hybrid+or+remote;Say+hi+on+any+of+these+%F0%9F%91%87" />
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/gustavosanchezgalarza/" title="LinkedIn"><img src="./assets/social/linkedin.svg" width="44" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="https://github.com/gusanchefullstack" title="GitHub"><img src="./assets/social/github.svg" width="44" alt="GitHub" /></a>
-  &nbsp;
-  <a href="https://dev.to/gusanchedev" title="DEV Community"><img src="./assets/social/devto.svg" width="44" alt="DEV Community" /></a>
-  &nbsp;
-  <a href="https://x.com/gusanchedev" title="X"><img src="./assets/social/x.svg" width="44" alt="X" /></a>
-  &nbsp;
-  <a href="https://bsky.app/profile/gusanchedev.bsky.social" title="Bluesky"><img src="./assets/social/bluesky.svg" width="44" alt="Bluesky" /></a>
-  &nbsp;
-  <a href="https://www.freecodecamp.org/gusanchedev" title="freeCodeCamp"><img src="./assets/social/freecodecamp.svg" width="44" alt="freeCodeCamp" /></a>
-</div>
+<a href="https://www.linkedin.com/in/gustavosanchezgalarza/"><img alt="LinkedIn: gustavosanchezgalarza" src="https://img.shields.io/badge/LinkedIn-gustavosanchezgalarza-bdd4e7?style=flat-square&labelColor=212227" /></a>
+<a href="https://dev.to/gusanchedev"><img alt="DEV: @gusanchedev" src="https://img.shields.io/badge/DEV-%40gusanchedev-bdd4e7?style=flat-square&labelColor=212227&logo=devdotto&logoColor=bdd4e7" /></a>
+<a href="https://x.com/gusanchedev"><img alt="X: @gusanchedev" src="https://img.shields.io/badge/X-%40gusanchedev-bdd4e7?style=flat-square&labelColor=212227&logo=x&logoColor=bdd4e7" /></a>
+<a href="https://bsky.app/profile/gusanchedev.bsky.social"><img alt="Bluesky: gusanchedev.bsky.social" src="https://img.shields.io/badge/Bluesky-gusanchedev.bsky.social-bdd4e7?style=flat-square&labelColor=212227&logo=bluesky&logoColor=bdd4e7" /></a>
+<a href="https://www.frontendmentor.io/profile/gusanchefullstack"><img alt="Frontend Mentor: gusanchefullstack" src="https://img.shields.io/badge/Frontend%20Mentor-gusanchefullstack-bdd4e7?style=flat-square&labelColor=212227&logo=frontendmentor&logoColor=bdd4e7" /></a>
+<a href="https://master.dev/u/gustavosanchezdev/"><img alt="Master.dev: gustavosanchezdev" src="https://img.shields.io/badge/Master.dev-gustavosanchezdev-bdd4e7?style=flat-square&labelColor=212227" /></a>
