@@ -8,27 +8,29 @@
 
 ## Selected proof
 
-Five products. Five kinds of engineering judgment.
+Six products. Six kinds of engineering judgment.
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-01-dark.svg" /><img alt="EnglishChunks.guru — AI speaking coach in production" src="./assets/readme/card-01-light.svg" width="49%" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-02-dark.svg" /><img alt="Nelson — Full-stack personal budgeting" src="./assets/readme/card-02-light.svg" width="49%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-02-dark.svg" /><img alt="Voice Profile Onboarding — Voice AI onboarding experiment" src="./assets/readme/card-02-light.svg" width="49%" /></picture>
 </p>
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-03-dark.svg" /><img alt="FX Checker — Tested currency intelligence" src="./assets/readme/card-03-light.svg" width="49%" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-04-dark.svg" /><img alt="Voice Profile Onboarding — Voice AI onboarding experiment" src="./assets/readme/card-04-light.svg" width="49%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-03-dark.svg" /><img alt="IdiomsMasterGirl — Local-first AI idiom coach" src="./assets/readme/card-03-light.svg" width="49%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-04-dark.svg" /><img alt="Nelson — Full-stack personal budgeting" src="./assets/readme/card-04-light.svg" width="49%" /></picture>
 </p>
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-05-dark.svg" /><img alt="IdiomsMasterGirl — Local-first AI idiom coach" src="./assets/readme/card-05-light.svg" width="49%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-05-dark.svg" /><img alt="JobPilot — AI job-hunting agent" src="./assets/readme/card-05-light.svg" width="49%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-06-dark.svg" /><img alt="FX Checker — Tested currency intelligence" src="./assets/readme/card-06-light.svg" width="49%" /></picture>
 </p>
 
 | | Links |
 |:--|:--|
 | **01 EnglishChunks.guru** | [Visit product ↗](https://englishchunks.guru) · [Source](https://github.com/gusanchefullstack/englishchunks.guru) |
-| **02 Nelson** | [Visit product ↗](https://fsdev-nelson-frontend.vercel.app) · [Source](https://github.com/gusanchefullstack/fsdev-nelson-frontend) |
-| **03 FX Checker** | [Visit product ↗](https://fsdev-foreign-exchange-checker.vercel.app) · [Source](https://github.com/gusanchefullstack/fsdev-foreign-exchange-checker) |
-| **04 Voice Profile Onboarding** | [Source](https://github.com/gusanchefullstack/voice-profile-onboarding) · [Write-up on DEV](https://dev.to/gusanchedev/voice-profile-onboarding-replace-a-signup-form-with-a-two-minute-voice-chat-and-cut-its-cost-by-30h1) |
-| **05 IdiomsMasterGirl** | [Source](https://github.com/gusanchefullstack/idioms-master-girl) · [Write-up on DEV](https://dev.to/gusanchedev/i-built-my-wife-a-patient-english-idiom-coach-that-runs-on-our-laptop-2m0h) |
+| **02 Voice Profile Onboarding** | [Source](https://github.com/gusanchefullstack/voice-profile-onboarding) · [Write-up on DEV](https://dev.to/gusanchedev/voice-profile-onboarding-replace-a-signup-form-with-a-two-minute-voice-chat-and-cut-its-cost-by-30h1) |
+| **03 IdiomsMasterGirl** | [Source](https://github.com/gusanchefullstack/idioms-master-girl) · [Write-up on DEV](https://dev.to/gusanchedev/i-built-my-wife-a-patient-english-idiom-coach-that-runs-on-our-laptop-2m0h) |
+| **04 Nelson** | [Visit product ↗](https://fsdev-nelson-frontend.vercel.app) · [Source](https://github.com/gusanchefullstack/fsdev-nelson-frontend) |
+| **05 JobPilot** | [Source](https://github.com/gusanchefullstack/jobpilot) |
+| **06 FX Checker** | [Visit product ↗](https://fsdev-foreign-exchange-checker.vercel.app) · [Source](https://github.com/gusanchefullstack/fsdev-foreign-exchange-checker) |
 
 ## Stack
 
@@ -46,13 +48,14 @@ Five products. Five kinds of engineering judgment.
 - [My learning path to software engineer](https://dev.to/gusanchedev/my-learning-path-to-software-engineer-2lb)
 
 <details>
-<summary><strong>All 22 projects</strong>: case studies, apps and UI builds</summary>
+<summary><strong>All 23 projects</strong>: case studies, apps and UI builds</summary>
 
 | Project | Description | Stack | Links |
 |---|---|---|---|
 | **EnglishChunks.guru** | Daily practice of real English chunks (A1–C2): hear it, say it, write it, read it aloud, with pronunciation scoring from self-hosted open-source speech models and AI tips from Gemma 4. Spec-driven | Next.js 16 · React 19 · TypeScript · Drizzle · Neon Postgres · FastAPI · Python | [Live](https://englishchunks.guru) · [Source](https://github.com/gusanchefullstack/englishchunks.guru) |
 | **IdiomsMasterGirl** | Local-first daily English idiom practice partner: learn one idiom a day, then say it and write it with AI feedback on speech and writing. Spec-driven | Next.js 16 · React 19 · TypeScript · Ollama (Gemma) · faster-whisper · Vitest | [Source](https://github.com/gusanchefullstack/idioms-master-girl) |
 | **Nelson Frontend** | Personal budget web app that turns planned paychecks and bills into buckets that fill as money moves, with charts, auth and WCAG 2.2 AA accessibility. Spec-driven | React 19 · TypeScript · Vite · Tailwind 4 · TanStack Router & Query · Better Auth | [Live](https://fsdev-nelson-frontend.vercel.app) · [Source](https://github.com/gusanchefullstack/fsdev-nelson-frontend) |
+| **JobPilot** | AI job-hunting agent: finds IT jobs through the Adzuna API, scores each 0–100 against your profile with GPT-4o, and researches companies with a Browserbase + Stagehand browsing agent | Next.js 16 · React 19 · TypeScript · OpenAI · Stagehand · InsForge · PostHog | [Source](https://github.com/gusanchefullstack/jobpilot) |
 | **FX Checker** | Currency converter with live central-bank rates, rate-history charts, multi-currency compare, favorites and CSV export. Spec-driven | React 19 · TypeScript · Vite · CSS Modules · Vitest | [Live](https://fsdev-foreign-exchange-checker.vercel.app) · [Source](https://github.com/gusanchefullstack/fsdev-foreign-exchange-checker) |
 | **GitHub User Search App** | Looks up any GitHub user via the REST API with light/dark themes and friendly error states. Spec-driven | React 19 · TypeScript · Vite · CSS Modules · Vitest | [Live](https://fsdev-github-user-search-app.vercel.app) · [Source](https://github.com/gusanchefullstack/fsdev-github-user-search-app) |
 | **Advice Generator App** | Serves random advice from the Advice Slip API at the roll of a dice. Spec-driven | React 19 · TypeScript · Vite · CSS Modules · Vitest | [Live](https://fsdev-advice-generator-app.vercel.app) · [Source](https://github.com/gusanchefullstack/fsdev-advice-generator-app) |
