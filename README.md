@@ -1,4 +1,4 @@
-<a href="https://www.gustavosanchez.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/hero-dark.svg" /><img alt="Gustavo Sanchez — Full-stack AI Software Engineer in San Francisco, CA. I turn product ambiguity into shipped AI systems. 20+ software projects shipped in 2026 · 5 AI products shipped · 86% active learners on EnglishChunks.guru." src="./assets/readme/hero-light.svg" width="100%" /></picture></a>
+<a href="https://www.gustavosanchez.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/hero-dark.svg" /><img alt="Gustavo Sanchez — Full-stack AI Software Engineer in San Francisco, CA. I build full-stack AI apps and ship them to production. 20+ software projects shipped in 2026 · 5 AI products shipped · 86% active learners on EnglishChunks.guru." src="./assets/readme/hero-light.svg" width="100%" /></picture></a>
 
 <p align="center">
   <a href="https://www.gustavosanchez.dev"><strong>gustavosanchez.dev</strong></a> &nbsp;·&nbsp;
@@ -21,7 +21,7 @@ I’m looking for a software engineering role where I can build and ship AI feat
 
 ## Featured artifacts
 
-Six products, each with a number that proves it works. Click a card to open its case study.
+Projects I designed and shipped. Each one shows the problem, the decision I made and the evidence. Click a card to open its case study.
 
 <p>
 <a href="https://www.gustavosanchez.dev/artifacts/englishchunks"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-01-dark.svg" /><img alt="EnglishChunks.guru — AI speaking coach in production. Read the case study." src="./assets/readme/card-01-light.svg" width="49%" /></picture></a>
@@ -32,7 +32,7 @@ Six products, each with a number that proves it works. Click a card to open its 
 <a href="https://www.gustavosanchez.dev/artifacts/idiomsmastergirl"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-04-dark.svg" /><img alt="IdiomsMasterGirl — Local-first AI idiom coach. Read the case study." src="./assets/readme/card-04-light.svg" width="49%" /></picture></a>
 </p>
 <p>
-<a href="https://www.gustavosanchez.dev/artifacts/fx-checker"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-05-dark.svg" /><img alt="FX Checker — Tested currency intelligence. Read the case study." src="./assets/readme/card-05-light.svg" width="49%" /></picture></a>
+<a href="https://www.gustavosanchez.dev/artifacts/fx-checker"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-05-dark.svg" /><img alt="FX Checker — Tested currency research tool. Read the case study." src="./assets/readme/card-05-light.svg" width="49%" /></picture></a>
 <a href="https://www.gustavosanchez.dev/artifacts/jobpilot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/card-06-dark.svg" /><img alt="JobPilot — AI job-hunting agent. Read the case study." src="./assets/readme/card-06-light.svg" width="49%" /></picture></a>
 </p>
 
